@@ -2,7 +2,7 @@
 
 **Public Research Showcase · Independent Research & Development · Established 2026**
 
-[![DOI 10.5281/zenodo.25334836](https://zenodo.org/badge/DOI/10.5281/zenodo.25334836.svg)](https://doi.org/10.5281/zenodo.25334836)
+[![DOI 10.5281/zenodo.25334836](assets/doi-badge.svg)](https://doi.org/10.5281/zenodo.25334836)
 
 **Ahmed Ibrahim — Engineer & AI Developer**  
 Founder & Project Lead · [ORCID 0009-0001-6111-4162](https://orcid.org/0009-0001-6111-4162)

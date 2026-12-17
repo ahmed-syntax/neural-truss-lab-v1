@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="24" viewBox="0 0 202 24" role="img" aria-labelledby="doi-title">
+  <title id="doi-title">DOI 10.5281/zenodo.25334836</title>
+  <rect width="202" height="24" rx="4" fill="#1b5e83"/>
+  <path d="M4 0h35v24H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4z" fill="#263444"/>
+  <g fill="white" font-family="Verdana, Geneva, sans-serif" font-size="11" text-anchor="middle">
+    <text x="19.5" y="16" font-weight="bold">DOI</text>
+    <text x="120.5" y="16">10.5281/zenodo.25334836</text>
+  </g>
+</svg>
