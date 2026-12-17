@@ -11,6 +11,10 @@ Neural Truss Lab investigates when machine learning helps engineers search for b
 
 [Research results](#research-results) · [Technical overview](#technical-overview) · [Limitations](#limitations) · [Citation and contributions](#citation-and-contributions)
 
+![Minimum-mass comparison. At 360 FEM calls, neural screening retained 33.3% of starting mass versus 49.3% for FEM-only evolution. At 0.22 seconds, the medians were 86.3% and 75.5%, respectively.](assets/search-budget-comparison.png)
+
+*Each comparison uses 30 matched seeds. Lower retained mass is better among designs that passed verification.*
+
 ## Research results
 
 The study ran **1,380 trials**, including planned controls, across **seven synthetic challenges** and **30 matched seeds per challenge**. A separate **60-trial** follow-up examined the exact-mass control. The table reports the minimum-mass result against FEM-only evolution.
@@ -25,16 +29,19 @@ Matched methods started from the same scenario within each seed. The search dead
 
 On **96** graphs from two held-out synthetic mechanisms, the constitutive-force GNN achieved a pooled displacement MAE of **0.227 mm** compared with **0.282 mm** for a zero predictor. Its member-force MAE was **4.513 kN** compared with **4.225 kN** for zero. The search used a separate data-only model. In the fixed-FEM multiple-removal challenge, **17 of 30** neural-guided and **9 of 30** FEM-only selections failed the held-back checks. These are descriptive counts for the tested scenarios.
 
+![Held-out prediction errors. The GNN and zero predictor had displacement MAEs of 0.227 and 0.282 mm and force MAEs of 4.513 and 4.225 kN.](assets/held-out-prediction.png)
+
 ## Technical overview
 
 - **Computational mechanics.** A planar, linear-elastic FEM solver provides displacements, axial forces, stresses, and reactions. Analytical checks and equilibrium tests were used to validate it.
 - **Graph learning.** Graphs represent joints and members. The model predicts nodal displacements and signed axial forces. Frozen evaluation compared the predictions with simple baselines under a change in structural mechanism.
 - **Search and verification.** The study separated proposal ranking from FEM scoring. Final FEM checks exposed failures under sampled load and member-removal scenarios.
 
-```text
-Synthetic trusses → FEM reference → Graph-model evaluation
-Candidate proposals → Screening policy → FEM scoring → Held-back verification
-```
+![High-level architecture. Synthetic trusses pass through a FEM reference for graph-model evaluation. In the search path, proposals pass through screening, FEM scoring, and held-back verification.](assets/high-level-architecture.png)
+
+![Concept illustration of three workbench views: FEM reference, GNN estimate, and error review.](assets/workbench-workflow.png)
+
+*Workbench concept illustration. The symbols are generic. No application screenshot or run output is shown.*
 
 ## Limitations
 
