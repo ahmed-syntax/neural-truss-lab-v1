@@ -2,8 +2,12 @@
 
 **Public Research Showcase · Independent Research & Development · Established 2026**
 
+[![DOI 10.5281/zenodo.25334836](https://zenodo.org/badge/DOI/10.5281/zenodo.25334836.svg)](https://doi.org/10.5281/zenodo.25334836)
+
 **Ahmed Ibrahim — Engineer & AI Developer**  
-Founder & Project Lead
+Founder & Project Lead · [ORCID 0009-0001-6111-4162](https://orcid.org/0009-0001-6111-4162)
+
+[Read the official research report on Zenodo](https://zenodo.org/records/25334836) · [Download the PDF](https://zenodo.org/records/25334836/files/Neural_Truss_Lab_V1_Research_Report.pdf?download=1)
 
 Neural Truss Lab investigates when machine learning helps engineers search for better structural designs. V1 combined a finite element (FEM) reference solver, a graph neural network (GNN), and controlled design-search comparisons on synthetic planar trusses.
 
@@ -61,7 +65,9 @@ This showcase presents the method and aggregate findings. The research implement
 
 ## Citation and contributions
 
-**Suggested citation:** Ahmed Ibrahim (2026). *Neural Truss Lab V1 — Public Research Showcase*. Version 1.0.0.
+**Research report citation**
+
+> Ibrahim, A. (2026). *Neural Truss Lab V1: Budget-Constrained Search for Planar Trusses* (Version 1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.25334836](https://doi.org/10.5281/zenodo.25334836)
 
 Ahmed Ibrahim founded and led Neural Truss Lab, set its research direction and experimental scope, and directed its presentation. Automated tools assisted with implementation, analysis, and documentation.
 
