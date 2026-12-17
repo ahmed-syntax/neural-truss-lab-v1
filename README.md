@@ -11,11 +11,11 @@ Neural Truss Lab investigates when machine learning helps engineers search for b
 
 [Research results](#research-results) · [Technical overview](#technical-overview) · [Limitations](#limitations) · [Citation and contributions](#citation-and-contributions)
 
+## Research results
+
 ![Minimum-mass comparison. At 360 FEM calls, neural screening retained 33.3% of starting mass versus 49.3% for FEM-only evolution. At 0.22 seconds, the medians were 86.3% and 75.5%, respectively.](assets/search-budget-comparison.png)
 
 *Each comparison uses 30 matched seeds. Lower retained mass is better among designs that passed verification.*
-
-## Research results
 
 The study ran **1,380 trials**, including planned controls, across **seven synthetic challenges** and **30 matched seeds per challenge**. A separate **60-trial** follow-up examined the exact-mass control. The table reports the minimum-mass result against FEM-only evolution.
 
@@ -30,6 +30,16 @@ Matched methods started from the same scenario within each seed. The search dead
 On **96** graphs from two held-out synthetic mechanisms, the constitutive-force GNN achieved a pooled displacement MAE of **0.227 mm** compared with **0.282 mm** for a zero predictor. Its member-force MAE was **4.513 kN** compared with **4.225 kN** for zero. The search used a separate data-only model. In the fixed-FEM multiple-removal challenge, **17 of 30** neural-guided and **9 of 30** FEM-only selections failed the held-back checks. These are descriptive counts for the tested scenarios.
 
 ![Held-out prediction errors. The GNN and zero predictor had displacement MAEs of 0.227 and 0.282 mm and force MAEs of 4.513 and 4.225 kN.](assets/held-out-prediction.png)
+
+### Archived comparison across challenges
+
+![Original trial summary comparing neural guidance against FEM-only evolution and random search across seven challenges under FEM-call and wall-clock budgets.](assets/matched-seed-outcomes.png)
+
+*Positive values favor neural guidance. Feasibility is checked first. The intervals summarize variation across matched seeds.*
+
+### Structural optimization replay
+
+[Watch the six-second minimum-mass replay](assets/minimum-mass-replay.mp4). This replay compares random search, FEM-only evolution, neural guidance, and exact-mass screening on one synthetic case. The animations interpolate between recorded FEM checkpoints. Open **View raw** if GitHub shows a file page.
 
 ## Technical overview
 
@@ -54,5 +64,7 @@ This showcase presents the method and aggregate findings. The research implement
 **Suggested citation:** Ahmed Ibrahim (2026). *Neural Truss Lab V1 — Public Research Showcase*. Version 1.0.0.
 
 Ahmed Ibrahim founded and led Neural Truss Lab, set its research direction and experimental scope, and directed its presentation. Automated tools assisted with implementation, analysis, and documentation.
+
+The paired-outcome chart and replay come from the Neural Truss Lab V1 project archive. The replay omits its internal case identifier.
 
 **Copyright © 2026 Ahmed Ibrahim. All rights reserved** for original showcase material for which Ahmed Ibrahim holds the applicable rights. This showcase grants no additional reuse license.
